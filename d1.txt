@@ -3,3 +3,8 @@
 a=10
 b=20
 c=a+b
+
+//Working on Story 131
+
+int age = 30;
+int age = 40;
